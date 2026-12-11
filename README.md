@@ -29,6 +29,8 @@ A complete business analysis for a web-based student consultation booking system
 *   Performed gap analysis and proposed actionable solutions
 *   Wrote Agile user stories with acceptance criteria
 
+This project was completed as part of my Business Analysis portfolio development.
+
 ## 🔗 Connect with Me
 💼 **[LinkedIn Profile](https://www.linkedin.com/in/selloaneletsoara)**
 🐙 **[GitHub Portfolio](https://github.com/Dev-releh)**
